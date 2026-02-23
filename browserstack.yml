@@ -1,0 +1,127 @@
+  # =============================
+  # Set BrowserStack Credentials
+  # =============================
+  # Add your BrowserStack userName and accessKey here or set BROWSERSTACK_USERNAME and
+  # BROWSERSTACK_ACCESS_KEY as env variables
+  userName: prabhatray_HynwdZ
+  accessKey: tpscqovKzZsYRVed3i5j
+  # ======================
+  # BrowserStack Reporting
+  # ======================
+  # The following capabilities are used to set up reporting on BrowserStack:
+  # Set 'projectName' to the name of your project. Example, Marketing Website
+  #projectName: 7Eleven_Android
+  projectName: Android_7NOW
+  #projectName: IOS_7Eleven
+  #projectName: Android_7Eleven
+  # Set `buildName` as the name of the job / testsuite being run
+  buildName: Login
+  framework : cucumber-testng
+  # `buildIdentifier` is a unique id to differentiate every execution that gets appended to
+  # buildName. Choose your buildIdentifier format from the available expressions:
+  # ${BUILD_NUMBER} (Default): Generates an incremental counter with every execution
+  # ${DATE_TIME}: Generates a Timestamp with every execution. Eg. 05-Nov-19:30
+  # Read more about buildIdentifiers here -> https://www.browserstack.com/docs/automate/selenium/organize-tests
+  buildIdentifier: '#${BUILD_NUMBER}' # Supports strings along with either/both ${expression}
+  # =======================================
+  # App
+  # =======================================
+  # Set `app` to use the appliction under test for Appium sessions.
+  # Available options:
+  # app: '/path/to/local/app.apk'
+  # OR
+  # app: 'bs://<app-id>' # App URL returned when uploading the app to BrowserStack manually
+  # Visit https://www.browserstack.com/docs/app-automate/appium/set-up-tests/specify-app for more options
+  #7N v5.2601.0(533).ipa
+  #app: bs://8a096f33277af5dad89b31d602502a10eeabc62b
+  #7E IOS 7E v4.2601.0.(2810).ipa
+  #app: bs://e40bfd6893fad214bd66b222c8838d73c1ddbb2f
+  #7E Android 7E v4.2601.0(117692).apk
+  #app: bs://fc5c0d60a40c32c3b0a83c2436dedd8d74937edb
+  #7N ANDROID (7N v.2601.0(400000495).apk)
+  app: bs://ce9e39216627cfa4590e6259206b2d761021b150
+  #ipad
+  #app: bs://9217b9409c4057b2b7aa16d342f0ed9443c5e99a
+  #speedWay Android (Speedway v7.2512.0(983))
+  #app: bs://f3a3ae3b945a76887fc2049dee8fd1a028c19093
+  #SpeedWay IOS (Speedway v7.2512.0(1150).ipa)
+  #app: bs://363301418442ca7e511fccb1afaef45c23100961
+  #For Android Run Uncomment Below midSessionInstallApps
+#  midSessionInstallApps :
+#    - bs://ebaf7127792c28a43153f10388d2e13566a4ca07
+    #For IOS Run Uncomment Below midSessionInstallApps
+    #midSessionInstallApps:
+    #    - bs://08689b03694912633240c603fec1d23be6fc3e2e
+    #    - bs://995fce865afc4552ff8e0a3a80dd67c889b469ac
+    #    - bs://363301418442ca7e511fccb1afaef45c23100961
+    # =======================================
+    # Platforms (Browsers / Devices to test)
+    # =======================================
+    # Platforms object contains all the browser / device combinations you want to test on.
+    # Entire list available here -> (https://www.browserstack.com/list-of-browsers-and-platforms/automate)
+  #platforms:
+  #  - platformName: ios
+  #    platformVersion: 18|18|18
+  #    deviceName: iPhone 16 Pro|iPhone 16 Plus|iPhone 16
+  platforms:
+    - platformName: android
+      platformVersion: 15.0|15.0
+      deviceName: Samsung Galaxy S.*|Google Pixel 9.*
+  #platforms:
+  #  - platformName: ios
+  #    platformVersion: 16
+  #    deviceName: iPad Pro 11 2022
+  # =======================
+  # Parallels per Platform
+  # =======================
+  # The number of parallel threads to be used for each platform set.
+  # BrowserStack's SDK runner will select the best strategy based on the configured value
+  #
+  # Example 1 - If you have configured 3 platforms and set `parallelsPerPlatform` as 2, a total of 6 (2 * 3) parallel threads will be used on BrowserStack
+  #
+  # Example 2 - If you have configured 1 platform and set `parallelsPerPlatform` as 5, a total of 5 (1 * 5) parallel threads will be used on BrowserStack
+  parallelsPerPlatform: 10
+  source: java:appium-intellij:v1.1.6
+  # ==========================================
+  # BrowserStack Local
+  # (For localhost, staging/private websites)
+  # ==========================================
+  # Set browserStackLocal to true if your website under test is not accessible publicly over the internet
+  # Learn more about how BrowserStack Local works here -> https://www.browserstack.com/docs/automate/selenium/local-testing-introduction
+  browserstackLocal: false # <boolean> (Default false)
+  percy: false
+  # Options to be passed to BrowserStack local in-case of advanced configurations
+  # browserStackLocalOptions:
+  # localIdentifier: # <string> (Default: null) Needed if you need to run multiple instances of local.
+  # forceLocal: true  # <boolean> (Default: false) Set to true if you need to resolve all your traffic via BrowserStack Local tunnel.
+  # skipBinaryInitialisation: true # <boolean> (Default: false) Set to true if you need to skip the Local Binary initialisation through SDK.
+  # Entire list of arguments available here -> https://www.browserstack.com/docs/automate/selenium/manage-incoming-connections
+  # ===================
+  # Debugging features
+  # ===================
+  debug: false # <boolean> # Set to true if you need screenshots for every selenium command ran
+  networkLogs: false # <boolean> Set to true to enable HAR logs capturing
+  networkLogsOptions:
+    captureContent: false
+  consoleLogs: errors # <string> Remote browser's console debug levels to be printed (Default: errors)
+  logLevel : debug
+  interactiveDebugging: false
+  video : true
+  appiumVersion: 2.18.0
+  autoGrantPermissions: false
+  autoAcceptAlerts: true
+  gpsLocation: 33.1506744,-96.8236116
+  #testOrchestrationOptions:
+  #  retryTestsOnFailure:
+  #    enabled: true
+  #    maxRetries: 1
+  # Available options are `disable`, `errors`, `warnings`, `info`, `verbose` (Default: errors)
+  # Test Observability is an intelligent test reporting & debugging product. It collects data using the SDK. Read more about what data is collected at https://www.browserstack.com/docs/test-observability/references/terms-and-conditions
+  # Visit observability.browserstack.com to see your test reports and insights. To disable test observability, specify `testObservability: false` in the key below.
+  # Test Observability is an intelligent test reporting & debugging product. It collects data using the SDK. Read more about what data is collected at https://www.browserstack.com/docs/test-observability/references/terms-and-conditions
+  # Visit observability.browserstack.com to see your test reports and insights. To disable test observability, specify `testObservability: false` in the key below.
+  # Test Observability is an intelligent test reporting & debugging product. It collects data using the SDK. Read more about what data is collected at https://www.browserstack.com/docs/test-observability/references/terms-and-conditions
+  # Visit observability.browserstack.com to see your test reports and insights. To disable test observability, specify `testObservability: false` in the key below.
+  testObservability: true
+  # Set this flag as false to run on real device/emulator/simulator
+  browserstackAutomation: true

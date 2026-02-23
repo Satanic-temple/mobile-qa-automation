@@ -1,0 +1,7 @@
+{
+  "status": "Pump Offline",
+  "fuelTransactionId": "{{transaction_id}}",
+  "storeNo": "{{store_id}}",
+  "pumpNo": "1",
+  "unavailable_pumps": [1, 4, 5]
+}

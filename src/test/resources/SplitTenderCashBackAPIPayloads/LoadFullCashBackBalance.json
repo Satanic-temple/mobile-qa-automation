@@ -1,0 +1,10 @@
+{
+  "loyalty_id": "loyalty_id",
+  "customer_id": "customer_id",
+  "amount": "amount",
+"paymentProvider": "cashback",
+"metadata": {
+"order_type": "7now",
+"useNewCashbackWallet": true
+}
+}

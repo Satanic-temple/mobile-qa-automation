@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Android 7Now Suite" parallel="tests" thread-count="100">
+    <test name="Android 7Now Test">
+        <parameter name="platform" value="android"/>
+        <parameter name="app" value="7Now"/>
+        <classes>
+            <class name="runnerTest.RunnerTest"/>
+        </classes>
+    </test>
+</suite>

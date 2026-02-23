@@ -1,0 +1,6 @@
+{
+  "echoBack": "my echo",
+  "embossedCardNumber": "{{cardNumber}}",
+  "merchantId": "99087909995",
+  "sourceCode": "InternetWithoutEAN"
+}

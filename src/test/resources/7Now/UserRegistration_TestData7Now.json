@@ -1,0 +1,47 @@
+[
+  {
+    "mobileNumber": "5550000510",
+    "emailId": "0510@testmail.com",
+    "appName": "7Now",
+    "firstName": "Manuel",
+    "lastName": "Greenholt",
+    "zipCode": "17923",
+    "registered": true
+  },
+  {
+    "mobileNumber": "5550000605",
+    "emailId": "0605@testmail.com",
+    "appName": "7Now",
+    "firstName": "Dannie",
+    "lastName": "Baumbach",
+    "zipCode": "65535",
+    "registered": true
+  },
+  {
+    "mobileNumber": "5550001688",
+    "emailId": "1688@testmail.com",
+    "appName": "7Now",
+    "firstName": "Winfred",
+    "lastName": "Predovic",
+    "zipCode": "82044",
+    "registered": true
+  },
+  {
+    "mobileNumber": "5550005013",
+    "emailId": "5013@testmail.com",
+    "appName": "7Now",
+    "firstName": "Brunilda",
+    "lastName": "Abshire",
+    "zipCode": "87031",
+    "registered": true
+  },
+  {
+    "mobileNumber": "5550004907",
+    "emailId": "4907@testmail.com",
+    "appName": "7Now",
+    "firstName": "Farrah",
+    "lastName": "Ebert",
+    "zipCode": "55536",
+    "registered": true
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "mobileNumber": "5550003090",
+    "emailId": "3090@tcstestmail.com",
+    "firstName": "Jamy",
+    "lastName": "Garcia",
+    "country": "US",
+    "zipCode": "75063"
+  },
+  {
+    "mobileNumber": "5550003091",
+    "emailId": "3091@tcstestmail.com",
+    "firstName": "Ethan",
+    "lastName": "Johnson",
+    "country": "US",
+    "zipCode": "75063"
+  }
+]

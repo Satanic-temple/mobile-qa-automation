@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "productId": "?productId1",
+      "canceled": 1,
+      "completed": 1,
+      "upc": "?upc1"
+    },
+    {
+      "productId": "?productId2",
+      "canceled": 1,
+      "upc": "?upc2"
+    },
+    {
+      "productId": "?productId3",
+      "completed": 0,
+      "upc": "?upc3",
+      "substitutedTo": [
+        {
+          "productId": "?sub3",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "productId": "?productId4",
+      "completed": 1,
+      "upc": "?upc4",
+      "substitutedTo": [
+        {
+          "productId": "?sub4",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "productId": "?productId5",
+      "completed": 0,
+      "upc": "?upc5",
+      "substitutedTo": [
+        {
+          "productId": "?sub5",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "productId": "?productId6",
+      "completed": 1,
+      "upc": "?upc6"
+    }
+  ]
+}

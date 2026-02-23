@@ -1,0 +1,8 @@
+{
+  "live": false,
+  "country": "US",
+  "application":"oneapp",
+  "gateway": "GATEWAY_PLACEHOLDER",
+  "payment_mode":"PAYMENT_MODE_PLACEHOLDER",
+  "payment_method_id": "CARD_ID_PLACEHOLDER"
+}

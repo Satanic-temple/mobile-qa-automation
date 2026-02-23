@@ -1,0 +1,23 @@
+{
+  "items": [
+
+    {
+      "productId": "?productId",
+      "completed": 0,
+      "canceled": 2,
+      "upc": "?upc",
+      "substitutedTo": [
+        {
+          "productId": "?sub1",
+          "quantity": 1
+
+        },
+        {
+          "productId": "?sub2",
+          "quantity": 1
+        }
+      ]
+
+    }
+  ]
+}

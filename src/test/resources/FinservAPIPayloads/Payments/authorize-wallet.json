@@ -1,0 +1,44 @@
+{
+  "order_type": "7NOW",
+  "order_id": "ORDER_ID_PLACEHOLDER",
+  "capture": true,
+  "amount": {{amount}},
+  "is_delivery": false,
+  "payment_method_details": {
+    "payment_method_id": "WALLET_ID_PLACEHOLDER",
+    "payment_mode": "digitalwallet",
+    "gateway": "wallet",
+    "country": "US"
+  },
+  "customer_details": {
+    "first_name": "jason",
+    "last_name": "p",
+    "email": "jasonpresher@att,net",
+    "phone_number": "8177335361"
+  },
+  "payment_metadata_details": {
+    "store_id": "16280",
+    "store_category": "",
+    "channel": "google",
+    "app_name": "7NOW",
+    "city": "Tampa",
+    "state": "FL",
+    "country": "US",
+    "currency": "usd",
+    "company_id": "71101"
+  },
+  "shipping_details": {
+    "firstName": "Surya",
+    "lastName": "kukkapalli",
+    "streetAddress": "7700 Eastport Pkwy.",
+    "locality": "La Vista",
+    "region": "NE",
+    "postalCode": "35226",
+    "countryCodeAlpha2": "US"
+  },
+  "live": false,
+  "dollarPreauthEnabled": true,
+  "dollarPreauthEnabledStoreList": [
+    "all"
+  ]
+}

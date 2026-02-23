@@ -1,0 +1,37 @@
+{
+  "status": "Pump Reserved",
+  "fuelTransactionId": "{{transaction_id}}",
+  "storeNo": "{{store_id}}",
+  "pumpNo": "1",
+  "fuel_brand": "{{fuel_brand}}",
+  "fuel_data": {
+    "grades": [
+      {
+        "abbr": "RUL",
+        "name": "Regular Unleaded",
+        "price": 2399,
+        "cash_price": 2199,
+        "grade_id": "001",
+        "product_id": 1
+      },
+      {
+        "abbr": "NMB",
+        "name": "Mid-grade Unleaded",
+        "price": 2499,
+        "cash_price": 2499,
+        "grade_id": "073",
+        "product_id": 11
+      },
+      {
+        "abbr": "PUL",
+        "name": "Premium Unleaded",
+        "price": 2799,
+        "cash_price": 2799,
+        "grade_id": "003",
+        "product_id": 2
+      }
+    ],
+    "last_updated": 1603921590,
+    "groupId":"30"
+  }
+}

@@ -1,0 +1,336 @@
+18:26:15.989 [AWT-EventQueue-0] INFO  c.b.sdk.actions.EnableBrowserStack - Setting enable browserstack run update
+18:26:15.989 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/ggad3004/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:26:15.989 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+18:26:15.993 [AWT-EventQueue-0] INFO  c.b.sdk.actions.DisableBrowserStack - Setting disable browserstack run update
+18:26:15.993 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/ggad3004/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:26:15.993 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+00:10:56.010 [AWT-EventQueue-0] INFO  c.b.sdk.actions.DisableBrowserStack - Setting disable browserstack run update
+00:10:56.013 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+00:10:56.013 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:10:56.017 [AWT-EventQueue-0] INFO  c.b.sdk.actions.EnableBrowserStack - Setting enable browserstack run update
+00:10:56.017 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+00:10:56.017 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:11:39.531 [AWT-EventQueue-0] INFO  c.b.sdk.launchers.LaunchMavenCommand - Integrate source: java:appium-intellij:2.0.1-IC
+00:11:39.531 [AWT-EventQueue-0] INFO  c.b.sdk.launchers.LaunchMavenCommand - Executing maven archetype command - browserstack-sdk-archetype-integrate
+00:11:51.428 [sh] INFO  c.b.sdk.launchers.LaunchMavenCommand - Completed maven archetype command
+22:13:26.018 [AWT-EventQueue-0] INFO  c.b.sdk.actions.DisableBrowserStack - Setting disable browserstack run update
+22:13:26.022 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+22:13:26.023 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+22:13:26.026 [AWT-EventQueue-0] INFO  c.b.sdk.actions.EnableBrowserStack - Setting enable browserstack run update
+22:13:26.027 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+22:13:26.027 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+22:14:08.852 [AWT-EventQueue-0] INFO  c.b.sdk.launchers.LaunchMavenCommand - Integrate source: java:appium-intellij:2.0.1-IC
+22:14:08.852 [AWT-EventQueue-0] INFO  c.b.sdk.launchers.LaunchMavenCommand - Executing maven archetype command - browserstack-sdk-archetype-integrate
+22:14:11.647 [sh] INFO  c.b.sdk.launchers.LaunchMavenCommand - Completed maven archetype command
+22:20:02.183 [ApplicationImpl pooled thread 61] INFO  c.b.s.l.BrowserStackRunExtension - testng
+22:20:02.183 [ApplicationImpl pooled thread 61] INFO  com.browserstack.sdk.utils.Helpers - true
+22:20:02.185 [ApplicationImpl pooled thread 61] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+22:20:02.185 [ApplicationImpl pooled thread 61] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+22:20:02.185 [ApplicationImpl pooled thread 61] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+22:20:02.185 [ApplicationImpl pooled thread 61] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+09:53:35.317 [ApplicationImpl pooled thread 82] INFO  c.b.s.l.BrowserStackRunExtension - testng
+09:53:35.318 [ApplicationImpl pooled thread 82] INFO  com.browserstack.sdk.utils.Helpers - true
+09:53:35.318 [ApplicationImpl pooled thread 82] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+09:53:35.318 [ApplicationImpl pooled thread 82] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+09:53:35.318 [ApplicationImpl pooled thread 82] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+09:53:35.318 [ApplicationImpl pooled thread 82] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+10:09:18.452 [ApplicationImpl pooled thread 84] INFO  c.b.s.l.BrowserStackRunExtension - testng
+10:09:18.452 [ApplicationImpl pooled thread 84] INFO  com.browserstack.sdk.utils.Helpers - true
+10:09:18.452 [ApplicationImpl pooled thread 84] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+10:09:18.452 [ApplicationImpl pooled thread 84] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+10:09:18.452 [ApplicationImpl pooled thread 84] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+10:09:18.452 [ApplicationImpl pooled thread 84] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+10:54:11.480 [ApplicationImpl pooled thread 166] INFO  c.b.s.l.BrowserStackRunExtension - testng
+10:54:11.484 [ApplicationImpl pooled thread 166] INFO  com.browserstack.sdk.utils.Helpers - true
+10:54:11.486 [ApplicationImpl pooled thread 166] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+10:54:11.486 [ApplicationImpl pooled thread 166] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+10:54:11.487 [ApplicationImpl pooled thread 166] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+10:54:11.487 [ApplicationImpl pooled thread 166] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+10:57:00.734 [ApplicationImpl pooled thread 171] INFO  c.b.s.l.BrowserStackRunExtension - testng
+10:57:00.734 [ApplicationImpl pooled thread 171] INFO  com.browserstack.sdk.utils.Helpers - true
+10:57:00.734 [ApplicationImpl pooled thread 171] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+10:57:00.734 [ApplicationImpl pooled thread 171] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+10:57:00.734 [ApplicationImpl pooled thread 171] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+10:57:00.734 [ApplicationImpl pooled thread 171] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:03:08.097 [ApplicationImpl pooled thread 179] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:03:08.097 [ApplicationImpl pooled thread 179] INFO  com.browserstack.sdk.utils.Helpers - true
+11:03:08.097 [ApplicationImpl pooled thread 179] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:03:08.097 [ApplicationImpl pooled thread 179] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:03:08.097 [ApplicationImpl pooled thread 179] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:03:08.097 [ApplicationImpl pooled thread 179] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:10:26.833 [ApplicationImpl pooled thread 186] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:10:26.833 [ApplicationImpl pooled thread 186] INFO  com.browserstack.sdk.utils.Helpers - true
+11:10:26.833 [ApplicationImpl pooled thread 186] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:10:26.833 [ApplicationImpl pooled thread 186] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:10:26.833 [ApplicationImpl pooled thread 186] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:10:26.833 [ApplicationImpl pooled thread 186] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:14:37.631 [ApplicationImpl pooled thread 204] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:14:37.631 [ApplicationImpl pooled thread 204] INFO  com.browserstack.sdk.utils.Helpers - true
+11:14:37.633 [ApplicationImpl pooled thread 204] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:14:37.633 [ApplicationImpl pooled thread 204] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:14:37.634 [ApplicationImpl pooled thread 204] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:14:37.634 [ApplicationImpl pooled thread 204] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:17:29.353 [ApplicationImpl pooled thread 212] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:17:29.353 [ApplicationImpl pooled thread 212] INFO  com.browserstack.sdk.utils.Helpers - true
+11:17:29.353 [ApplicationImpl pooled thread 212] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:17:29.353 [ApplicationImpl pooled thread 212] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:17:29.353 [ApplicationImpl pooled thread 212] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:17:29.353 [ApplicationImpl pooled thread 212] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:19:31.750 [ApplicationImpl pooled thread 216] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:19:31.750 [ApplicationImpl pooled thread 216] INFO  com.browserstack.sdk.utils.Helpers - true
+11:19:31.750 [ApplicationImpl pooled thread 216] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:19:31.750 [ApplicationImpl pooled thread 216] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:19:31.750 [ApplicationImpl pooled thread 216] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:19:31.750 [ApplicationImpl pooled thread 216] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:27:08.611 [ApplicationImpl pooled thread 235] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:27:08.611 [ApplicationImpl pooled thread 235] INFO  com.browserstack.sdk.utils.Helpers - true
+11:27:08.612 [ApplicationImpl pooled thread 235] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:27:08.612 [ApplicationImpl pooled thread 235] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:27:08.612 [ApplicationImpl pooled thread 235] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:27:08.612 [ApplicationImpl pooled thread 235] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:30:20.357 [ApplicationImpl pooled thread 237] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:30:20.357 [ApplicationImpl pooled thread 237] INFO  com.browserstack.sdk.utils.Helpers - true
+11:30:20.359 [ApplicationImpl pooled thread 237] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:30:20.359 [ApplicationImpl pooled thread 237] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:30:20.359 [ApplicationImpl pooled thread 237] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:30:20.359 [ApplicationImpl pooled thread 237] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:37:10.342 [ApplicationImpl pooled thread 249] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:37:10.342 [ApplicationImpl pooled thread 249] INFO  com.browserstack.sdk.utils.Helpers - true
+11:37:10.344 [ApplicationImpl pooled thread 249] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:37:10.344 [ApplicationImpl pooled thread 249] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:37:10.344 [ApplicationImpl pooled thread 249] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:37:10.344 [ApplicationImpl pooled thread 249] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:40:36.926 [ApplicationImpl pooled thread 259] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:40:36.926 [ApplicationImpl pooled thread 259] INFO  com.browserstack.sdk.utils.Helpers - true
+11:40:36.926 [ApplicationImpl pooled thread 259] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:40:36.926 [ApplicationImpl pooled thread 259] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:40:36.926 [ApplicationImpl pooled thread 259] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:40:36.926 [ApplicationImpl pooled thread 259] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:46:13.792 [ApplicationImpl pooled thread 271] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:46:13.792 [ApplicationImpl pooled thread 271] INFO  com.browserstack.sdk.utils.Helpers - true
+11:46:13.792 [ApplicationImpl pooled thread 271] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:46:13.792 [ApplicationImpl pooled thread 271] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:46:13.792 [ApplicationImpl pooled thread 271] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:46:13.792 [ApplicationImpl pooled thread 271] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:52:50.851 [ApplicationImpl pooled thread 283] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:52:50.851 [ApplicationImpl pooled thread 283] INFO  com.browserstack.sdk.utils.Helpers - true
+11:52:50.852 [ApplicationImpl pooled thread 283] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:52:50.852 [ApplicationImpl pooled thread 283] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:52:50.852 [ApplicationImpl pooled thread 283] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:52:50.852 [ApplicationImpl pooled thread 283] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+12:17:48.155 [ApplicationImpl pooled thread 311] INFO  c.b.s.l.BrowserStackRunExtension - testng
+12:17:48.155 [ApplicationImpl pooled thread 311] INFO  com.browserstack.sdk.utils.Helpers - true
+12:17:48.156 [ApplicationImpl pooled thread 311] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+12:17:48.156 [ApplicationImpl pooled thread 311] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+12:17:48.156 [ApplicationImpl pooled thread 311] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+12:17:48.156 [ApplicationImpl pooled thread 311] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+12:23:01.827 [ApplicationImpl pooled thread 321] INFO  c.b.s.l.BrowserStackRunExtension - testng
+12:23:01.828 [ApplicationImpl pooled thread 321] INFO  com.browserstack.sdk.utils.Helpers - true
+12:23:01.828 [ApplicationImpl pooled thread 321] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+12:23:01.828 [ApplicationImpl pooled thread 321] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+12:23:01.828 [ApplicationImpl pooled thread 321] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+12:23:01.828 [ApplicationImpl pooled thread 321] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+13:09:38.176 [ApplicationImpl pooled thread 366] INFO  c.b.s.l.BrowserStackRunExtension - testng
+13:09:38.176 [ApplicationImpl pooled thread 366] INFO  com.browserstack.sdk.utils.Helpers - true
+13:09:38.177 [ApplicationImpl pooled thread 366] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+13:09:38.177 [ApplicationImpl pooled thread 366] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+13:09:38.177 [ApplicationImpl pooled thread 366] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+13:09:38.177 [ApplicationImpl pooled thread 366] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+13:52:10.560 [ApplicationImpl pooled thread 394] INFO  c.b.s.l.BrowserStackRunExtension - testng
+13:52:10.561 [ApplicationImpl pooled thread 394] INFO  com.browserstack.sdk.utils.Helpers - true
+13:52:10.561 [ApplicationImpl pooled thread 394] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+13:52:10.561 [ApplicationImpl pooled thread 394] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+13:52:10.561 [ApplicationImpl pooled thread 394] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+13:52:10.561 [ApplicationImpl pooled thread 394] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+14:01:16.331 [ApplicationImpl pooled thread 384] INFO  c.b.s.l.BrowserStackRunExtension - testng
+14:01:16.331 [ApplicationImpl pooled thread 384] INFO  com.browserstack.sdk.utils.Helpers - true
+14:01:16.332 [ApplicationImpl pooled thread 384] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+14:01:16.332 [ApplicationImpl pooled thread 384] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+14:01:16.332 [ApplicationImpl pooled thread 384] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+14:01:16.332 [ApplicationImpl pooled thread 384] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+14:04:44.291 [ApplicationImpl pooled thread 418] INFO  c.b.s.l.BrowserStackRunExtension - testng
+14:04:44.292 [ApplicationImpl pooled thread 418] INFO  com.browserstack.sdk.utils.Helpers - true
+14:04:44.292 [ApplicationImpl pooled thread 418] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+14:04:44.292 [ApplicationImpl pooled thread 418] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+14:04:44.292 [ApplicationImpl pooled thread 418] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+14:04:44.292 [ApplicationImpl pooled thread 418] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+14:27:30.807 [ApplicationImpl pooled thread 439] INFO  c.b.s.l.BrowserStackRunExtension - testng
+14:27:30.807 [ApplicationImpl pooled thread 439] INFO  com.browserstack.sdk.utils.Helpers - true
+14:27:30.807 [ApplicationImpl pooled thread 439] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+14:27:30.808 [ApplicationImpl pooled thread 439] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+14:27:30.808 [ApplicationImpl pooled thread 439] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+14:27:30.808 [ApplicationImpl pooled thread 439] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+15:27:32.993 [ApplicationImpl pooled thread 547] INFO  c.b.s.l.BrowserStackRunExtension - testng
+15:27:32.993 [ApplicationImpl pooled thread 547] INFO  com.browserstack.sdk.utils.Helpers - true
+15:27:32.993 [ApplicationImpl pooled thread 547] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+15:27:32.993 [ApplicationImpl pooled thread 547] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+15:27:32.993 [ApplicationImpl pooled thread 547] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+15:27:32.994 [ApplicationImpl pooled thread 547] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+15:45:56.130 [ApplicationImpl pooled thread 579] INFO  c.b.s.l.BrowserStackRunExtension - testng
+15:45:56.130 [ApplicationImpl pooled thread 579] INFO  com.browserstack.sdk.utils.Helpers - true
+15:45:56.131 [ApplicationImpl pooled thread 579] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+15:45:56.131 [ApplicationImpl pooled thread 579] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+15:45:56.131 [ApplicationImpl pooled thread 579] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+15:45:56.131 [ApplicationImpl pooled thread 579] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+15:48:02.189 [ApplicationImpl pooled thread 582] INFO  c.b.s.l.BrowserStackRunExtension - testng
+15:48:02.189 [ApplicationImpl pooled thread 582] INFO  com.browserstack.sdk.utils.Helpers - true
+15:48:02.190 [ApplicationImpl pooled thread 582] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+15:48:02.190 [ApplicationImpl pooled thread 582] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+15:48:02.190 [ApplicationImpl pooled thread 582] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+15:48:02.190 [ApplicationImpl pooled thread 582] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+17:36:27.456 [ApplicationImpl pooled thread 613] INFO  c.b.s.l.BrowserStackRunExtension - testng
+17:36:27.457 [ApplicationImpl pooled thread 613] INFO  com.browserstack.sdk.utils.Helpers - true
+17:36:27.457 [ApplicationImpl pooled thread 613] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+17:36:27.457 [ApplicationImpl pooled thread 613] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+17:36:27.457 [ApplicationImpl pooled thread 613] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+17:36:27.457 [ApplicationImpl pooled thread 613] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+17:41:40.130 [ApplicationImpl pooled thread 622] INFO  c.b.s.l.BrowserStackRunExtension - testng
+17:41:40.130 [ApplicationImpl pooled thread 622] INFO  com.browserstack.sdk.utils.Helpers - true
+17:41:40.130 [ApplicationImpl pooled thread 622] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+17:41:40.130 [ApplicationImpl pooled thread 622] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+17:41:40.130 [ApplicationImpl pooled thread 622] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+17:41:40.130 [ApplicationImpl pooled thread 622] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+18:09:10.336 [ApplicationImpl pooled thread 628] INFO  c.b.s.l.BrowserStackRunExtension - testng
+18:09:10.336 [ApplicationImpl pooled thread 628] INFO  com.browserstack.sdk.utils.Helpers - true
+18:09:10.337 [ApplicationImpl pooled thread 628] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:09:10.337 [ApplicationImpl pooled thread 628] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:09:10.337 [ApplicationImpl pooled thread 628] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+18:09:10.337 [ApplicationImpl pooled thread 628] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+18:14:57.936 [AWT-EventQueue-0] INFO  c.b.sdk.actions.DisableBrowserStack - Setting disable browserstack run update
+18:14:57.938 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:14:57.939 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+18:14:57.942 [AWT-EventQueue-0] INFO  c.b.sdk.actions.EnableBrowserStack - Setting enable browserstack run update
+18:14:57.942 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:14:57.942 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+18:14:59.011 [AWT-EventQueue-0] INFO  c.b.sdk.actions.DisableBrowserStack - Setting disable browserstack run update
+18:14:59.011 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:14:59.011 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+18:14:59.014 [AWT-EventQueue-0] INFO  c.b.sdk.actions.EnableBrowserStack - Setting enable browserstack run update
+18:14:59.014 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:14:59.014 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+18:17:26.512 [ApplicationImpl pooled thread 638] INFO  c.b.s.l.BrowserStackRunExtension - testng
+18:17:26.512 [ApplicationImpl pooled thread 638] INFO  com.browserstack.sdk.utils.Helpers - true
+18:17:26.514 [ApplicationImpl pooled thread 638] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:17:26.514 [ApplicationImpl pooled thread 638] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:17:26.514 [ApplicationImpl pooled thread 638] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+18:17:26.514 [ApplicationImpl pooled thread 638] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+18:21:29.958 [ApplicationImpl pooled thread 659] INFO  c.b.s.l.BrowserStackRunExtension - testng
+18:21:29.959 [ApplicationImpl pooled thread 659] INFO  com.browserstack.sdk.utils.Helpers - true
+18:21:29.959 [ApplicationImpl pooled thread 659] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:21:29.959 [ApplicationImpl pooled thread 659] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:21:29.959 [ApplicationImpl pooled thread 659] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+18:21:29.959 [ApplicationImpl pooled thread 659] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+18:25:59.608 [ApplicationImpl pooled thread 661] INFO  c.b.s.l.BrowserStackRunExtension - testng
+18:25:59.608 [ApplicationImpl pooled thread 661] INFO  com.browserstack.sdk.utils.Helpers - true
+18:25:59.608 [ApplicationImpl pooled thread 661] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:25:59.608 [ApplicationImpl pooled thread 661] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:25:59.608 [ApplicationImpl pooled thread 661] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+18:25:59.608 [ApplicationImpl pooled thread 661] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:06:42.935 [ApplicationImpl pooled thread 685] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:06:42.935 [ApplicationImpl pooled thread 685] INFO  com.browserstack.sdk.utils.Helpers - true
+19:06:42.936 [ApplicationImpl pooled thread 685] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:06:42.936 [ApplicationImpl pooled thread 685] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:06:42.936 [ApplicationImpl pooled thread 685] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:06:42.936 [ApplicationImpl pooled thread 685] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:15:55.522 [ApplicationImpl pooled thread 696] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:15:55.522 [ApplicationImpl pooled thread 696] INFO  com.browserstack.sdk.utils.Helpers - true
+19:15:55.522 [ApplicationImpl pooled thread 696] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:15:55.522 [ApplicationImpl pooled thread 696] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:15:55.522 [ApplicationImpl pooled thread 696] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:15:55.522 [ApplicationImpl pooled thread 696] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:20:23.786 [ApplicationImpl pooled thread 706] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:20:23.786 [ApplicationImpl pooled thread 706] INFO  com.browserstack.sdk.utils.Helpers - true
+19:20:23.788 [ApplicationImpl pooled thread 706] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:20:23.788 [ApplicationImpl pooled thread 706] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:20:23.788 [ApplicationImpl pooled thread 706] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:20:23.788 [ApplicationImpl pooled thread 706] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:30:55.104 [ApplicationImpl pooled thread 726] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:30:55.104 [ApplicationImpl pooled thread 726] INFO  com.browserstack.sdk.utils.Helpers - true
+19:30:55.105 [ApplicationImpl pooled thread 726] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:30:55.105 [ApplicationImpl pooled thread 726] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:30:55.105 [ApplicationImpl pooled thread 726] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:30:55.105 [ApplicationImpl pooled thread 726] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:34:04.614 [ApplicationImpl pooled thread 726] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:34:04.614 [ApplicationImpl pooled thread 726] INFO  com.browserstack.sdk.utils.Helpers - true
+19:34:04.614 [ApplicationImpl pooled thread 726] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:34:04.614 [ApplicationImpl pooled thread 726] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:34:04.614 [ApplicationImpl pooled thread 726] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:34:04.614 [ApplicationImpl pooled thread 726] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:39:14.633 [ApplicationImpl pooled thread 741] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:39:14.633 [ApplicationImpl pooled thread 741] INFO  com.browserstack.sdk.utils.Helpers - true
+19:39:14.634 [ApplicationImpl pooled thread 741] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:39:14.634 [ApplicationImpl pooled thread 741] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:39:14.634 [ApplicationImpl pooled thread 741] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:39:14.634 [ApplicationImpl pooled thread 741] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:39:51.089 [ApplicationImpl pooled thread 741] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:39:51.090 [ApplicationImpl pooled thread 741] INFO  com.browserstack.sdk.utils.Helpers - true
+19:39:51.091 [ApplicationImpl pooled thread 741] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:39:51.091 [ApplicationImpl pooled thread 741] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:39:51.091 [ApplicationImpl pooled thread 741] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:39:51.091 [ApplicationImpl pooled thread 741] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+17:57:06.228 [ApplicationImpl pooled thread 111] INFO  c.b.s.l.BrowserStackRunExtension - testng
+17:57:06.228 [ApplicationImpl pooled thread 111] INFO  com.browserstack.sdk.utils.Helpers - true
+17:57:06.229 [ApplicationImpl pooled thread 111] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+17:57:06.229 [ApplicationImpl pooled thread 111] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+17:57:06.229 [ApplicationImpl pooled thread 111] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+17:57:06.230 [ApplicationImpl pooled thread 111] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+18:19:15.738 [ApplicationImpl pooled thread 156] INFO  c.b.s.l.BrowserStackRunExtension - testng
+18:19:15.738 [ApplicationImpl pooled thread 156] INFO  com.browserstack.sdk.utils.Helpers - true
+18:19:15.739 [ApplicationImpl pooled thread 156] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:19:15.739 [ApplicationImpl pooled thread 156] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:19:15.739 [ApplicationImpl pooled thread 156] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+18:19:15.739 [ApplicationImpl pooled thread 156] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+18:36:39.514 [ApplicationImpl pooled thread 197] INFO  c.b.s.l.BrowserStackRunExtension - testng
+18:36:39.514 [ApplicationImpl pooled thread 197] INFO  com.browserstack.sdk.utils.Helpers - true
+18:36:39.515 [ApplicationImpl pooled thread 197] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:36:39.515 [ApplicationImpl pooled thread 197] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+18:36:39.515 [ApplicationImpl pooled thread 197] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+18:36:39.515 [ApplicationImpl pooled thread 197] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:07:06.502 [ApplicationImpl pooled thread 208] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:07:06.502 [ApplicationImpl pooled thread 208] INFO  com.browserstack.sdk.utils.Helpers - true
+19:07:06.503 [ApplicationImpl pooled thread 208] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:07:06.503 [ApplicationImpl pooled thread 208] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:07:06.503 [ApplicationImpl pooled thread 208] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:07:06.503 [ApplicationImpl pooled thread 208] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:09:00.063 [ApplicationImpl pooled thread 209] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:09:00.063 [ApplicationImpl pooled thread 209] INFO  com.browserstack.sdk.utils.Helpers - true
+19:09:00.064 [ApplicationImpl pooled thread 209] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:09:00.064 [ApplicationImpl pooled thread 209] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:09:00.064 [ApplicationImpl pooled thread 209] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:09:00.065 [ApplicationImpl pooled thread 209] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:27:10.003 [ApplicationImpl pooled thread 247] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:27:10.003 [ApplicationImpl pooled thread 247] INFO  com.browserstack.sdk.utils.Helpers - true
+19:27:10.005 [ApplicationImpl pooled thread 247] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:27:10.006 [ApplicationImpl pooled thread 247] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:27:10.006 [ApplicationImpl pooled thread 247] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:27:10.006 [ApplicationImpl pooled thread 247] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:40:04.022 [AWT-EventQueue-0] INFO  c.b.sdk.actions.DisableBrowserStack - Setting disable browserstack run update
+19:40:04.023 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:40:04.023 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+19:40:04.028 [AWT-EventQueue-0] INFO  c.b.sdk.actions.EnableBrowserStack - Setting enable browserstack run update
+19:40:04.029 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:40:04.029 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - true
+19:46:32.331 [ApplicationImpl pooled thread 266] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:46:32.331 [ApplicationImpl pooled thread 266] INFO  com.browserstack.sdk.utils.Helpers - true
+19:46:32.332 [ApplicationImpl pooled thread 266] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:46:32.332 [ApplicationImpl pooled thread 266] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:46:32.332 [ApplicationImpl pooled thread 266] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:46:32.332 [ApplicationImpl pooled thread 266] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+19:52:46.001 [ApplicationImpl pooled thread 298] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:52:46.001 [ApplicationImpl pooled thread 298] INFO  com.browserstack.sdk.utils.Helpers - true
+19:52:46.001 [ApplicationImpl pooled thread 298] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:52:46.001 [ApplicationImpl pooled thread 298] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+19:52:46.001 [ApplicationImpl pooled thread 298] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+19:52:46.001 [ApplicationImpl pooled thread 298] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+11:29:02.963 [ApplicationImpl pooled thread 451] INFO  c.b.s.l.BrowserStackRunExtension - testng
+11:29:02.966 [ApplicationImpl pooled thread 451] INFO  com.browserstack.sdk.utils.Helpers - true
+11:29:02.975 [ApplicationImpl pooled thread 451] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:29:02.975 [ApplicationImpl pooled thread 451] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+11:29:02.975 [ApplicationImpl pooled thread 451] INFO  c.b.s.l.BrowserStackRunExtension - Adding Browserstack SDK javaagent argline
+11:29:02.975 [ApplicationImpl pooled thread 451] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC
+20:38:11.654 [ApplicationImpl pooled thread 1023] INFO  c.b.s.l.BrowserStackRunExtension - testng
+20:38:11.654 [ApplicationImpl pooled thread 1023] INFO  com.browserstack.sdk.utils.Helpers - true
+20:38:11.654 [ApplicationImpl pooled thread 1023] INFO  com.browserstack.sdk.utils.Helpers - /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+20:38:11.654 [ApplicationImpl pooled thread 1023] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: /Users/mrav3003/.m2/repository/com/browserstack/browserstack-java-sdk/1.40.6/browserstack-java-sdk-1.40.6.jar
+20:38:11.655 [ApplicationImpl pooled thread 1023] INFO  c.b.s.l.BrowserStackRunExtension - Replacing existing Browserstack SDK javaagent argline
+20:38:11.655 [ApplicationImpl pooled thread 1023] INFO  c.b.s.l.BrowserStackRunExtension - Plugin version: 2.0.1-IC

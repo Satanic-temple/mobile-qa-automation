@@ -1,0 +1,6 @@
+{
+    "embossedCardNumber": "{{cardNumber}}",
+    "sourceCode": "InternetWithoutEAN",
+    "merchantId": "99087909995",
+    "transactionAmount": {{amount}}
+}

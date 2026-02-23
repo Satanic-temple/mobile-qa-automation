@@ -1,0 +1,43 @@
+{
+  "partner_order_id": "?orderId",
+  "skipcart_order_id": "{{delivery_cart_id_QSR}}",
+  "skipcart_delivery_id": "{{delivery_order_id_QSR}}",
+  "event_status": "?eventStatus",
+  "order_status": "?orderStatus",
+  "event_time_utc": "2024-11-13T17:35:23.583Z",
+  "schedule_failed_reason": null,
+  "driver": {
+    "driver_id": "65848",
+    "first_name": "Bundle",
+    "last_name": "tester",
+    "phone": "6415570137",
+    "photo": "http://liveventsapi.skipcart.com/v1api//Driver/GetImage/EA10C6A1-A2AB-457A-A88B-36AB4B09E8B3",
+    "vehicle": {
+      "make": "Tesla",
+      "model": "3",
+      "color": "Black",
+      "license_plate": "J6B4JC",
+      "type": "Sedan"
+    }
+  },
+  "location": {
+    "lat": "29.427832572805492",
+    "lng": "-98.489873682142743"
+  },
+  "estimated_arrival": {
+    "time_utc": "2024-11-13T17:36:24Z",
+    "distance_meters": "5281"
+  },
+  "tracking_url": "https://livetrack.skipcart.com//?t=237126",
+  "delivery_details": {
+    "delivered_on_utc": "2024-11-13T17:37:23.583Z",
+    "signature": "http://liveeventsapi.skipcart.com/v1api//Jobs/GetDeliveryImage/",
+    "photo": "http://liveeventsapi.skipcart.com/v1api//Jobs/GetDeliveryImage/",
+    "remarks": null,
+    "delivery_fee": "9.95",
+    "return_reason": null
+  },
+  "parking_slot": null,
+  "reason_code": null,
+  "agg_order_id": null
+}

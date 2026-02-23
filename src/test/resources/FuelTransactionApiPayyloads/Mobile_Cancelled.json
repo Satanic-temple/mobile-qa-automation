@@ -1,0 +1,6 @@
+{
+	"status": "Mobile Canceled",
+	"fuelTransactionId": "{{transaction_id}}",
+	"storeNo": "{{store_id}}",
+	"pumpNo": "1"
+}

@@ -1,0 +1,66 @@
+{
+  "event_category": "dasher_enroute_to_dropoff",
+  "delivery": {
+    "id":  "1521087",
+    "status": "picked_up",
+    "dasher_status": "enroute_to_dropoff",
+    "quoted_delivery_time": "2018-01-17T19:57:07Z",
+    "fee": 0,
+    "rating": null,
+    "actual_pickup_time": "2018-01-17T20:50:04.918981Z",
+    "quoted_pickup_time": "2018-01-17T19:42:07Z",
+    "estimated_pickup_time": "2018-01-03T23:23:05Z",
+    "estimated_delivery_time": "2018-01-03T23:52:56Z",
+    "dropoff_address": {
+      "city": "Fremont",
+      "state": "CA",
+      "street": "43514 Christy Street",
+      "unit": "",
+      "zip_code": "94538"
+    },
+    "external_delivery_id": "Order_id: {{orderId}}  Store_id: 32980",
+    "actual_delivery_time": "2018-01-17T20:50:43.380171Z",
+    "tip": 0,
+    "signature_required": false,
+    "signature_image_url": null,
+    "delivery_tracking_url": null,
+    "updated_at": "2018-01-17T20:49:33.442377Z",
+    "currency": "USD",
+    "dropoff_instructions": "Dropoff instructions",
+    "pickup_address": {
+      "city": "Palo Alto",
+      "state": "CA",
+      "street": "470 Olive Ave",
+      "unit": "",
+      "zip_code": ""
+    },
+    "dasher": {
+      "phone_number": "9999999999",
+      "first_name": "Ada",
+      "last_name": "Lovelace",
+      "id": 7897789,
+      "profile_image_url": null,
+      "vehicle": {
+        "license_plate_number": "PLATENO",
+        "color": "Blue",
+        "make": "Toyota",
+        "model": "Corolla",
+        "year": "2006"
+      },
+      "location": {
+        "lat": 123.45,
+        "lng": -37.91
+      }
+    },
+    "order_value": 199,
+    "pickup_instructions": "Pickup instruction",
+    "customer": {
+      "phone_number": "999999999",
+      "first_name": "Jane",
+      "last_name": "Smith",
+      "email": "user@example.com"
+    }
+  },
+  "created_at": "2018-05-03T22:11:17.042353Z",
+  "event_data": {}
+}

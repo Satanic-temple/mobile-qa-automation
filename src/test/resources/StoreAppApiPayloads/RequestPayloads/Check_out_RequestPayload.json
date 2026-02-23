@@ -1,0 +1,5 @@
+{
+  "orderId": "?order_id",
+  "checkoutInitiated": true,
+  "status": "ready"
+}

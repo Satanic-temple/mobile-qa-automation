@@ -1,0 +1,224 @@
+image: git-registry.termn.us/service-apis/7now/7mp-common-pipelines/devicefarm:latest
+before_script:
+  - git clone -b common-pipeline https://gitlab-ci-token:${CI_JOB_TOKEN}@git.termn.us/7now/sre-team/7now-pipelines.git
+  - chmod +x 7now-pipelines/api-pipeline/*.sh
+  - apk add --no-cache jq
+  - ls -al
+#   - apk add jq
+#   - chmod +x 7now-pipelines/api-pipeline/*.sh
+#   - apk add --no-cache aws-cli
+#   # - cd 7now-pipelines/api-pipeline/
+#   # - ls -la
+#   - apk add --update --no-cache python3
+#   # - apk add --no-cache libxslt
+stages:
+  - pre_build
+  - maven-build-and-push-to-s3
+  - devicefarm-deployment
+
+pre_build:
+  stage: pre_build
+  id_tokens:
+    GITLAB_OIDC_TOKEN:
+      aud: https://oidc-git.termn.us
+  script:
+    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+  only:
+    - /^ver_.*$/
+    - /^devops.*$/
+    - master
+
+maven-build-step-7now-android:
+  stage: maven-build-and-push-to-s3
+  # image: git-registry.termn.us/7now/sre-team/7now-pipelines/openjdk:18
+  id_tokens:
+    GITLAB_OIDC_TOKEN:
+      aud: https://oidc-git.termn.us
+  script:
+    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+    - echo "---Starting maven build step---"
+    - java -version
+    - mvn clean package -DskipTests=true
+    - echo "--maven build complete--"
+    - echo "---starting push to s3---"
+    - ls -al
+    - zip -r target.zip target
+    # Unzip target.zip to extract zip-with-dependencies.zip
+    - unzip target.zip "target/zip-with-dependencies.zip" -d extracted
+    # Move the extracted zip-with-dependencies.zip to the root of the repository
+    - mv extracted/target/zip-with-dependencies.zip .
+    - aws s3 cp zip-with-dependencies.zip s3://7now-sre-team/DeviceFarm-selenium-zip/7Now-app-test/AndroidTests/
+    - echo "--Done pushing selenium code to s3--"
+  only:
+    - master
+    - devops_pipeline
+  when: on_success
+  artifacts:
+    paths:
+      - zip-with-dependencies.zip
+  # tags:
+  #   - gitlab-checkmarx-runner
+
+maven-build-step-7now-ios:
+  stage: maven-build-and-push-to-s3
+  # image: git-registry.termn.us/7now/sre-team/7now-pipelines/openjdk:18
+  id_tokens:
+    GITLAB_OIDC_TOKEN:
+      aud: https://oidc-git.termn.us
+  script:
+    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+    - echo "---Starting maven build step---"
+    - java -version
+    - mvn clean package -DskipTests=true
+    - echo "--maven build complete--"
+    - echo "---starting push to s3---"
+    - ls -al
+    - zip -r target.zip target
+    # Unzip target.zip to extract zip-with-dependencies.zip
+    - unzip target.zip "target/zip-with-dependencies.zip" -d extracted
+    # Move the extracted zip-with-dependencies.zip to the root of the repository
+    - mv extracted/target/zip-with-dependencies.zip .
+    - aws s3 cp target.zip s3://7now-sre-team/DeviceFarm-selenium-zip/7Now-app-test/
+    - echo "--Done pushing selenium code to s3--"
+  only:
+    - master
+    - devops_pipeline
+  when: on_success
+  artifacts:
+    paths:
+      - zip-with-dependencies.zip
+  # tags:
+  #   - mac-runner-nec
+
+maven-build-step-7Eleven-android:
+  stage: maven-build-and-push-to-s3
+  # image: git-registry.termn.us/7now/sre-team/7now-pipelines/openjdk:18
+  id_tokens:
+    GITLAB_OIDC_TOKEN:
+      aud: https://oidc-git.termn.us
+  script:
+    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+    - echo "---Starting maven build step---"
+    - java -version
+    - mvn clean package -DskipTests=true
+    - echo "--maven build complete--"
+    - echo "---starting push to s3---"
+    - ls -al
+    - zip -r target.zip target
+    # Unzip target.zip to extract zip-with-dependencies.zip
+    - unzip target.zip "target/zip-with-dependencies.zip" -d extracted
+    # Move the extracted zip-with-dependencies.zip to the root of the repository
+    - mv extracted/target/zip-with-dependencies.zip .
+    - aws s3 cp zip-with-dependencies.zip s3://7now-sre-team/DeviceFarm-selenium-zip/7Now-app-test/AndroidTests/
+    - echo "--Done pushing selenium code to s3--"
+  only:
+    - master
+    - devops_pipeline
+  when: on_success
+  artifacts:
+    paths:
+      - zip-with-dependencies.zip
+  # tags:
+  #   - gitlab-checkmarx-runner
+
+maven-build-step-7Eleven-ios:
+  stage: maven-build-and-push-to-s3
+  # image: git-registry.termn.us/7now/sre-team/7now-pipelines/openjdk:18
+  id_tokens:
+    GITLAB_OIDC_TOKEN:
+      aud: https://oidc-git.termn.us
+  script:
+    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+    - echo "---Starting maven build step---"
+    - java -version
+    - mvn clean package -DskipTests=true
+    - echo "--maven build complete--"
+    - echo "---starting push to s3---"
+    - ls -al
+    - zip -r target.zip target
+    # Unzip target.zip to extract zip-with-dependencies.zip
+    - unzip target.zip "target/zip-with-dependencies.zip" -d extracted
+    # Move the extracted zip-with-dependencies.zip to the root of the repository
+    - mv extracted/target/zip-with-dependencies.zip .
+    - aws s3 cp target.zip s3://7now-sre-team/DeviceFarm-selenium-zip/7Now-app-test/
+    - echo "--Done pushing selenium code to s3--"
+  only:
+    - master
+    - devops_pipeline
+  when: on_success
+  artifacts:
+    paths:
+      - zip-with-dependencies.zip
+  # tags:
+  #   - mac-runner-nec
+
+#deviceFarm_deployment_7now_android:
+#  cache: []
+#  dependencies:
+#    - maven-build-step-7now-android  # Ensure dependencies are built before running tests
+#  stage: devicefarm-deployment
+#  id_tokens:
+#    GITLAB_OIDC_TOKEN:
+#      aud: https://oidc-git.termn.us
+#  script:
+#    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+#    - chmod +x ./SevenNow/cicd/7now/android/deviceFarm.sh  # Ensure script is executable
+#    - sh ./SevenNow/cicd/7now/android/deviceFarm.sh  # Execute the script
+#  only:
+#    - master
+#    - devops_pipeline
+#    - /^ver_.*$/
+#
+#deviceFarm_deployment_7now_ios:
+#  cache: []
+#  dependencies:
+#    - maven-build-step-7now-ios  # Ensure dependencies are built before running tests
+#  stage: devicefarm-deployment
+#  id_tokens:
+#    GITLAB_OIDC_TOKEN:
+#      aud: https://oidc-git.termn.us
+#  script:
+#    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+#    - chmod +x ./SevenNow/cicd/7now/iOS/deviceFarm.sh  # Ensure script is executable
+#    - sh ./SevenNow/cicd/7now/iOS/deviceFarm.sh  # Execute the script
+#  only:
+#    - master
+#    - devops_pipeline
+#    - /^ver_.*$/
+#
+#
+#
+#deviceFarm_deployment_7Eleven_android:
+#  cache: []
+#  dependencies:
+#    - maven-build-step-7Eleven-android  # Ensure dependencies are built before running tests
+#  stage: devicefarm-deployment
+#  id_tokens:
+#    GITLAB_OIDC_TOKEN:
+#      aud: https://oidc-git.termn.us
+#  script:
+#    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+#    - chmod +x ./SevenNow/cicd/7Eleven/android/deviceFarm.sh  # Ensure script is executable
+#    - sh ./SevenNow/cicd/7Eleven/android/deviceFarm.sh  # Execute the script
+#  only:
+#    - master
+#    - devops_pipeline
+#    - /^ver_.*$/
+#
+#deviceFarm_deployment_7Eleven_ios:
+#  cache: []
+#  dependencies:
+#    - maven-build-step-7Eleven-ios  # Ensure dependencies are built before running tests
+#  stage: devicefarm-deployment
+#  id_tokens:
+#    GITLAB_OIDC_TOKEN:
+#      aud: https://oidc-git.termn.us
+#  script:
+#    - ./7now-pipelines/api-pipeline/oidc.sh $GITLAB_OIDC_TOKEN $NONPROD_7NOW_ROLE_ARN us-west-2
+#    - chmod +x ./SevenNow/cicd/7Eleven/iOS/deviceFarm.sh  # Ensure script is executable
+#    - sh ./SevenNow/cicd/7Eleven/iOS/deviceFarm.sh  # Execute the script
+#  only:
+#    - master
+#    - devops_pipeline
+#    - /^ver_.*$/
+#

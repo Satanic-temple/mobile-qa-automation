@@ -1,0 +1,16 @@
+{
+  "user_profile": {
+    "first_name": "?firstName",
+    "last_name": "?lastName",
+    "loyalty_id": "?loyaltyId",
+    "phone_number": "?phnum"
+  },
+  "status": [
+    "submitted"
+
+  ],
+  "size": 50,
+  "pageNo": 1,
+  "tab": "",
+  "source": "Store App"
+}

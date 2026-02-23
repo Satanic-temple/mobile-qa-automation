@@ -1,0 +1,25 @@
+{
+	"7Now": {
+		"mobileNumber1": "7324866713",
+		"mobOtp1": "732486",
+		"emailId1": "dinesh.kumbhare12345@gmail.com",
+		"emailOTP1": "732486",
+		"mobileNumber2": "5512087221,",
+		"mobOtp2": "551208",
+		"emailId2": "test1237890456@gmail.com",
+		"emailOTP2": "551208",
+		"storeNo" :"208457",
+		"ApiTestMobileNumber" : "3852968265",
+		"ApiTestEmailID" : "arti@yopmail.com"
+	},
+
+	"ProductDetails": {
+		"ProductName1": "Banana E2E",
+		"ProductSize1": "1Banana",
+		"ProductPrice1": "$0.79",
+		"ProductName2": "Fudge Brownie",
+		"ProductSize2": "1ct",
+		"ProductPrice2": "$1.29"
+		
+	}
+}

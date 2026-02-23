@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "productId": "?productid1",
+      "completed": 1,
+      "upc": "?upc1"
+    },
+    {
+      "productId": "?productid2",
+      "canceled": 1,
+      "upc": "?upc2"
+    }
+  ]
+}

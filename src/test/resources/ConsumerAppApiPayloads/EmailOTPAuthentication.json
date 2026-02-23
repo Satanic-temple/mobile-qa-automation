@@ -1,0 +1,7 @@
+{
+  "client_id": "oeFRrAjjLpbcKjmSfY9N0kk5zJADkONzQWC0IJqm",
+  "client_secret": "GBt3gTFRLmaaMcnmrYf0IeIO2nrqBfnJmqRAOOmjpBjUtXkviEQBCI74tYyUfytBUcRTN60oWpiZ4wHqleJXlsVmlIJt5Y8RTR4ZTkFZ5FNn2Db2nyJW7hf5uVx9Fc1y",
+  "mobile_number": "?mobilenumber",
+  "grant_type": "mfa",
+  "code":"?emailotp"
+}

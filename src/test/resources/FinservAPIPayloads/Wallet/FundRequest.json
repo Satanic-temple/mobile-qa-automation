@@ -1,0 +1,23 @@
+{
+  "paymentProvider": "STRIPE",
+  "amount": {{amount}},
+  "payment_method_details": {
+    "payment_method_id": "{{card_id}}",
+    "payment_mode":"card",
+    "gateway":"stripe",
+    "exp_month": "{{exp_month}}",
+    "exp_year": "{{exp_year}}",
+    "brand": "{{brand}}"
+  },
+  "metaData": {
+    "store_id": "10202",
+    "store_category": "test store_category",
+    "channel": "wallet",
+    "app_name": "OneApp",
+    "city": "Tampa",
+    "state": "FL",
+    "country": "US",
+    "currency": "usd",
+    "company_id": "71101"
+  }
+}

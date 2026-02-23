@@ -1,0 +1,483 @@
+
+Page: UserProfile
+
+Method Name: profileSignOut()
+Associated Step Definition: the user logs out from the app
+Description: The user will click on signOut button on profile screen
+
+Method Name: confirmSignOut()
+Associated Step Definition: the user logs out from the app
+Description: This method clicks on the signout button on confirm signout popup
+
+Method Name: makeDefaultPayment(String paymentMethodName) 
+Associated Step Definition: user make the {string} payment method default
+Description: User make the payment selecting default payment method
+
+Method Name: reorderProductFromOrderHistory()
+Associated Step Definition: user reorder products from order history
+Description: Users can order products from their orders from history
+
+-----------------------------------------------------------------------------------------------------
+Page: SearchResultPage
+
+Method Name: SRP_viewProduct_addProduct()
+Associated Step Definition:  the user add product after viewing
+Description: This method clicks on product and add it to cart
+
+Method Name: addSrpProduct(int productNum)
+Associated Step Definition:  no usage
+Description: this method simply adds product to cart from SRP on Android app
+
+Method Name: searchProductByKeywordRecentPopular(String item, String searchType)
+Associated Step Definition:  User search for {string} by using search type {string}
+Description: User can search for item by using search type any keyword (taken from recent popular).
+
+Method Name: searchProduct(String item, String searchType)
+Associated Step Definition:  no usage
+Description: User can search for item by using search type any keyword .
+
+Method Name: addproductFromProductListPage()
+Associated Step Definition:  User add product from product list page
+Description: User can add product from product list page
+
+----------------------------------------------------------------------------------------------------
+Page:ProductListPage
+
+Method Name:  addMultipleProducts(int productNum)
+Associated Step Definition:  the user the add {int} product from PLP
+Description: This method is used to add a specified number of products (productNum) on Android or iOS platforms. It locates "Add" buttons for products using XPath and adds
+products in a loop and logs the addition and scrolls down every 4 products for visibility or when a button is not found for Android. It locates and clicks the "Add" button for products using XPath and 
+scrolls down and retries if the button is not found.
+
+Method Name: goToPDPByIndex(int index) 
+Associated Step Definition: the user go to product {int}
+Description: This code is used to select a product from a PDP page.It finds the product using its position index in a structured XPath query then clicks on the located product using clickElement(product)and waits for 4 seconds after the click for any associated actions to complete.
+
+Method Name: goToPDPByName(String prodName) 
+Associated Step Definition:  the user go to product {string}
+Description: The user is scrolling the page and find the product name and then click on that element
+
+Method Name: goBack()
+Associated Step Definition: the user go back to previous page
+Description: This method is used to go back to previous page .
+
+-----------------------------------------------------------------------------------------------------
+Page: ProductDetailsPage
+
+Method Name: addProductsPDP()
+Associated Step Definition:  the user add product to cart
+                      the user the adds products {int} from PDP page(int means ProductNum)
+Description:  This method is used for adding products from PDP page
+
+Method Name: closePDPScreen()
+Associated Step Definition:  
+Description:
+
+Method Name: increaseProductQuantity()
+Associated Step Definition:  
+Description:
+
+Method Name: decreaseProductQuantity()
+Associated Step Definition:  
+Description:
+
+------------------------------------------------------------------------------------------------------
+Page: PaymentMethods
+
+Method Name: addPaymentMethod()
+Associated Step Definition:  User makes payment with {string} card
+Description: This method is used to add a payment method.It checks that the addPaymentmethod element is visible with an assertion then clicks the addPaymentmethod element using the clickElement function.
+
+Method Name: addCardDetails()
+Associated Step Definition:  User makes payment with {string} card
+Description: This method is used to add card details
+
+Method Name: cardAlreadyAdded()
+Associated Step Definition:  
+Description: It checks the cardAvailableOnCheckout element is visible with an assertion.
+
+Method Name: newCardAdding()
+Associated Step Definition:  
+Description: It checks the cardAvailableOnCheckout element is displayed then click on that and add card details.
+
+Method Name: changePaymentMethod()
+Associated Step Definition: User makes payment with {string} card 
+Description: It is used to change payment method.
+
+Method Name: payFromWallet()
+Associated Step Definition:  User makes payment with {string} card
+Description: The user can pay using 7-Eleven Wallet(String ->PaymentType)
+
+Method Name: payFromApplePay()
+Associated Step Definition:  User makes payment with {string} card
+Description: The user can pay from Apple Pay(String ->PaymentType)
+
+------------------------------------------------------------------------------------------------------
+Page: OffersPage
+
+Method Name: addProductsFromOffers()
+Associated Step Definition:  User adds products from offers page
+Description: The user will add products after viewing offers
+
+------------------------------------------------------------------------------------------------------
+Page: ConviniencePage 
+
+Method Name: clickOnSubcategoryCategory(String subcategory)
+Associated Step Definition:  user select {string} subcategory
+Description: User will select subcategory from convenience page
+
+Method Name: addProducts_SwipeAndroid(int count)
+Associated Step Definition:  user adds {int} products from the subcategory
+Description: user adds multiple products from the subcategory where maximum count will be 10.(int->count) in Android app
+
+Method Name: addProducts_SwipeiOS(int count)
+Associated Step Definition:  user adds {int} products from the subcategory
+Description: user adds multiple products from the subcategory (int->count) in iOS
+
+Method Name: addProducts_PDPAndroid(int count)
+Associated Step Definition:  the user add {int} product from PDP convenience category page
+Description: the user adds product  from PDP convenience category page in Android app
+
+Method Name:  addProducts_PDPiOS(int count)
+Associated Step Definition:  the user add {int} product from PDP convenience category page
+Description: the user adds product  from PDP convenience category page in iOS
+
+------------------------------------------------------------------------------------------------------
+Page: CheckOutsPage
+
+Method Name: verifyCheckoutHeader
+Associated Step Definition:  
+Description: Only used for checking  CheckoutHeader is displayed or not
+
+Method Name: getOrderStatusWithJavaThread(String storeIdVariable, String orderIdVariable)
+Associated Step Definition: click on view order status with wait and get {string} and {string} 
+Description: First wait for 20 seconds to be appear viewOrderStatus button then verify it.Then user click on viewOrderStatus button . Again wait for 30 seconds and click on orderStatus button. Then set the storeId and orderId.
+
+Method Name: validateAllFieldsOnCheckoutPage()
+Associated Step Definition:  
+Description: This method is used to validate fields like minutes, store ID, concat number and leave at door.
+
+Method: clickOnPayCTA()
+Associated Step Definition: User makes payment with {string} card 
+Description: This method is responsible for handling the "Pay" button action on both Android and iOS platforms. It ensures that the button is visible, clicks it, and then validates whether the "Thanks Your Order" confirmation message is displayed. It uses platform-specific logic for Android and iOS, includes waits to synchronize actions, and asserts successful completion of the payment process.
+
+Method: getOrderStatus(String storeIdVariable, String orderIdVariable)
+Associated Step Definition: click on view order status
+Description: First wait for 20 seconds to be appear viewOrderStatus button then verify it.Then user click on viewOrderStatus button . Again wait for 30 seconds and click on orderStatus button. Then set the storeId and orderId.
+
+
+Method: verifyTheStoreIdDisplayedOnTheScreen(String storeID)
+Associated Step Definition: verify the store id displayed on the screen as {string}
+Description: The method retrieves the store ID from the runtime data storage, logs a confirmation message indicating the store ID is displayed, and then returns the retrieved store ID. It ensures proper validation and logging of the store ID for further use.
+
+Method: orderPlaced_getOrderId()
+Associated Step Definition: Get the order id displayed on order status screen 
+Description: This method ensures that the order ID is correctly fetched, processed, stored, and made available for further validation or operations.
+
+Method: enterMobNumCheckout 
+Associated Step Definition: the user enters mobile number {string} on checkout page
+Description: This method is streamlined for handling mobile number input during the checkout process, ensuring the user or test flow continues smoothly.
+
+------------------------------------------------------------------------------------------------------
+Page: CartPage
+
+Method Name: verifyCartTab()
+Associated Step Definition:  
+Description: This method is used to verify CartHeader is displayed or not
+
+Method Name:  continueToCheckout()
+Associated Step Definition:  user taps on continue to checkout button
+Description: This method is used for clicking the continue to checkout button
+
+Method Name:  verifyLastChanceBeforeCheckoutScreen()
+Associated Step Definition:  verify Last chance before checkout screen
+Description: This method is used to check items before final checkout
+
+Method Name: increaseProductQunatity ( int numOfProducts)
+Associated Step Definition: user update the product quantity to {int}
+Description: This method is used to increase the number of product
+
+Method Name: tapOnCart()
+Associated Step Definition:  the user taps on cart tab
+Description: Clicking the cart button after adding products to the cart
+
+Method Name: verifyDiscountedPrice()
+Associated Step Definition:  verify the discounted price
+Description: If discounted price and Original price both are equal then get a message:Discounted price is applied. If not then get a message :Discounted price is not applied
+
+Method Name: addProductsFromCartScreen()
+Associated Step Definition:  User adds products from cart page
+Description: Checks if the cart is empty and either views existing items or searches for a product to add.Ensures additional products are added if the option is available.Handles scenarios where the cart shows as empty by interacting with a "shop now" option.
+Includes robust error handling with multiple try-catch blocks for smooth execution even if elements are missing or actions fail.
+
+Method Name: goToCartafterAddingProducts()
+Associated Step Definition:  User go the cart screen
+Description: method ensures navigation to the cart screen after adding products. It checks if the CartTab is available—if it is, it clicks it and then interacts with viewCart to proceed. If CartTab is unavailable, the method directly tries to access viewCart. It includes error handling to manage any issues during execution.
+
+Method Name: verifyCartIsEmpty()
+Associated Step Definition:  the user verifies cart is empty
+Description: It's a simple method used to validate cart status empty
+
+Method Name: verifyCartIsNotEmpty()
+Associated Step Definition:  the user verifies cart is  not empty
+Description: It's a simple method used to validate cart status not empty
+
+Method Name: closeCart()
+Associated Step Definition:  the user closes the cart
+Description:  the user click the close cart button
+
+Method Name: tapOnAddItems()
+Associated Step Definition: the user taps on add items on cart page
+Description:  the user tap on addItems
+
+Method Name: searchProductforAddingProductToCart()
+Associated Step Definition:  the user taps on add items on cart page
+Description:  This method is used to search a product in search bar and then it adds to cart
+
+------------------------------------------------------------------------------------------------------
+Page: HomePage
+
+Method Name: tapOnOffersBtn()
+Associated Step Definition: user clicks on offers button
+Description: user clicks on offers button
+
+Method Name: tapOnDealsItem()
+Associated Step Definition: user clicks on deal item
+Description: user clicks on deal item
+
+Method Name: tapOnUpsellItem()
+Associated Step Definition: user clicks on upsell item
+Description: user clicks on upsell item
+
+Method Name: getIOSWebElement(String text)
+Associated Step Definition: 
+Description: This method is used to return iOS element
+
+Method Name: tapOnCategoryBestSeller()
+Associated Step Definition: 
+Description: This method is used to scroll and go to BestSeller then click on.
+
+Method Name: searchProduct(String item)
+Associated Step Definition: the user search for {string}
+Description: This method is used to search item in search bar.
+
+Method Name: getAndroidWebElement(String text)
+Associated Step Definition: 
+Description: This method is used to return Android element
+
+Method Name: tapOnCarousel_addProducts(int productNum) 
+Associated Step Definition: the user adds any {string} products in the cart
+Description: The user add the product into cart
+
+Method Name: click_ViewCart() 
+Associated Step Definition: the user taps on view cart button
+Description: The user click on view cart button
+
+Method Name: verifyHomeScreen()
+Associated Step Definition: verify user is on the home page
+Description: Closes popups like goldPassPopupClose_711, "Your opinion matters to us", and explore if they appear. Interacts with the orders element and handles popups dynamically.
+Scrolls and clicks the shopNow button if available in 7Eleven app. Closes "Your opinion matters to us" and dealsPopUpCloseBtn popups for other apps then navigates to the home screen and verifies it.
+
+Method Name: tapOnCategoryByAnyName(String name) 
+Associated Step Definition: the user taps on category {string}
+Description: The user should tap on the any category.
+
+Method Name: navigateToUserProfile()
+Associated Step Definition: user is navigated to user profile screen"
+Description: Users click on HomeTab button then click on userProfile icon in 7-11 app otherwise only click on userProfile icon.
+
+Method Name: clickOnCategory(String category)
+Associated Step Definition: user clicks on {string} Category"
+Description: If user is on 7 Eleven App then go to Orders tab and click on Category. If Convenience is not empty then click on that element.
+
+Method Name: selectPickUpAddress(String address, String store, String zip)
+Associated Step Definition: user select the pickup store {string}"
+Description: The user should select the pickup store address
+
+Method Name: scrollToCategory(String CategoryName)
+Associated Step Definition: "the user scroll to {string} category
+Description: the user should scroll to category until it reach to specific categories
+
+Method Name: scrollToCategory_addProduct(int count, String text)
+Associated Step Definition: the user adds any {int} products in the cart from HOME > {string}"
+Description: The user should add the 2 or 3 product in the cart from home
+
+Method Name:t navigateToCartScreen()
+Associated Step Definition: the user navigates to cart screen"
+Description: The user should navigates to cart screen
+
+Method Name: closePopupsUntilCrossButtonVisible(List<WebElement> element) 
+Associated Step Definition: 
+Description: once cross button is visible then just close Popups.
+
+Method Name: closeFeedbackPopup()
+Associated Step Definition: user close feedback popup
+Description: The user should close the feedback popup from the screen
+
+Method Name: selectDeliveryAddress(String store, String deliveryAddress)
+Associated Step Definition :  Then user select the delivery address "33006"
+Description:  This method sets the delivery address for the user.  It accepts store and delivery address as param. In order to use this method please make sure you have added the Delivery Address in testData.xlsx file.
+
+Method Name: swipeAndAddProduct(int count,String product,String categoryName)
+Associated Step Definition:   Then user swipe and add 3 "Donut" product from "Fresh Bakery"
+Description: This methods scrolls to category visible on the page and add single or multiple products by clicking on them. It accepts 3 parameters count= number of products to be added, product=  name of the product(exact or appropriate match ) & categoryName =  from which category product to be added.
+----------------------------------------------------------------------------------------------------------
+Page: LoginPage
+
+Method Name: clickOnAllowOnPermissionController()
+Associated Step Definition: user clicks on allow on permission controller popup"
+Description: user click on popup to allow the permissions
+
+Method Name: enterMobileNumber(String number)
+Associated Step Definition: user is unregistered.Please continue the registration process
+Description: User should Enter the mobile number.
+
+Method Name: enterEmailId(String email)
+Associated Step Definition: user is unregistered.Please continue the registration process
+Description: user should enter the Email id.
+
+Method Name: enterFirstName(String firstName)
+Associated Step Definition: user is unregistered.Please continue the registration process
+Description: Enter the First Name
+
+Method Name: enterLastName(String lastName)
+Associated Step Definition: user is unregistered.Please continue the registration process
+Description: Enter the Last Name
+
+Method Name: enterOtp(String number)
+Associated Step Definition: 
+Description:User should enter top in text box
+
+Method Name: tapBackButton()
+Associated Step Definition: 
+Description: This method is used to go previous page.
+
+Method Name: enterUnitedStatesZipCode(String zipCodeUS) 
+Associated Step Definition: user is unregistered.Please continue the registration process
+Description: Enter the zip-code for unitedStates
+
+Method Name: tapOnCTA(String ctaNAme)
+Associated Step Definition: the user taps on CTA {string}
+Description:
+
+Method Name: navigateToTab(String tabName)
+Associated Step Definition: user navigate to {string} tab
+Description: The user should navigate to login page.
+
+Method Name: navigate_toOrderTab()
+Associated Step Definition: navigate to order tab
+Description: The user should navigate to order tab
+
+Method Name: userLogin(String mobileNumber) 
+Associated Step Definition: the user logs in the app using {string}
+Description: The user login in app using mobile number
+
+Method Name: TapOnSigninOrRegister()
+Associated Step Definition: the user taps on SignInOrRegister
+Description: The user should tap on signin button
+
+Method Name: RegistrationFlowAndroid(String mobileNumber, String email, String firstName, String lastName, String zipCodeUS)
+Associated Step Definition: 
+Description: This method is used for user registration.
+
+Method Name: registerUser(String mobileNumber, String email, String firstName, String lastName, String zipCodeUS)
+Associated Step Definition: 
+Description: It checks the config then click on RegistrationFlowAndroid
+
+Method Name: signInOrRegisterButtonIsVisible()
+Associated Step Definition: No Step Definition
+Description: This method is used to verify that button is visible or not.
+
+------------------------------------------------------------------------------------------------
+
+Page: CommonActions
+
+Method Name: elementToBeClickable(WebElement ele)
+Description: The method waits until a specified element is clickable on either Android or iOS platforms. It uses Explicit wait to ensure that the element is ready for interaction. It selects the appropriate driver based on the platform configuration and returns the clickable element. 
+
+Method Name: clickElement(WebElement ele)
+Description: The method first checks if the element is not null, ensures the element is clickable using the elementToBeClickable method, and then performs the click action. If any issue occurs during these steps, it catches the exception and fails the test using an assertion. 
+
+Method Name: typeText(WebElement ele, String text) 
+Description: Ensures the web element is not null. Waits for the element to appear on Android or iOS. Clicks on the element once it is ready. Clears the element's current value and sends the specified text to the element. Logs success with the entered value.
+Catches any exceptions, logs an error, and fails the test using Assert.fail.
+
+Method Name: doClear(WebElement ele)
+Description: The method is a straightforward utility that clears any existing text or value in a given web element. It utilizes Selenium's clear() method to ensure the web element is empty and ready for new input.
+
+Method Name: longPressAction(WebElement ele)
+Description: The method performs a long press gesture on a specified web element by executing a mobile-specific script using the Android driver. It identifies the element by its ID and specifies the duration of the gesture (2 seconds in this case) to simulate a long press action during mobile automation testing.
+
+Method name: scrollToEndAction()
+Description: This code performs a scrolling gesture on a mobile screen using a loop. It keeps scrolling in the downward direction until the canScrollMore condition becomes false. The scroll action is executed via the mobile: scrollGesture script, specifying parameters like the scrolling area, direction, and percentage. 
+
+Method name: scrollToText(String text) 
+Description: It identifies whether the platform is Android or iOS. If Android, then it searches for the element using an XPath query and stops the loop if the element is found. Catches and logs NoSuchElementException if the element is not found during the scroll. If iOS, it defines scroll parameters like the screen height, scroll increment, and scroll count and executes a swipe gesture with mobile:swipe and adjusts its position incrementally. Searches for the element after each scroll attempt using XPath and verifies if the element is visible and exits the loop if found. Limits scrolling attempts to prevent infinite loops. Prints logs indicating whether the element was found and how many scroll attempts were made.
+ 
+Method name: swipeAction(WebElement ele, String direction)
+Description: This method performs a swipe gesture for mobile automation testing on Android and iOS platforms. Android uses swipeGesture script via JavascriptExecutor. Parameters include direction, percent, speed, and elementId. iOS uses swipe script with similar parameters direction, percent and element.
+
+Method name: isElementNotNull(WebElement ele)
+Description: If element is null, it logs the message "Element is null" using Reporter.writeLog and fails the test by calling Assert.fail with the message "Element is null".
+
+Method name: scrollDown() 
+Description: This method performs a vertical swipe gesture on Android and iOS devices using precise low-level touch inputs. It calculates the screen's dimensions to determine the start and end points, swipes from the center to 25% of the screen height, and simulates the touch action using a sequence of steps (pointer down, move, pause, and pointer up).
+
+Method name: scrollToWebElementiOS(String text)
+Description: This method performs a scroll action on an iOS device by leveraging the mobile:scroll script using parameters direction and predicateString(Uses a predicate to identify the target element based on its label attribute and the provided text).
+
+Method name: swipeAtPositionBoth(int startX, int startY, int endX, int endY)
+Description: This method performs a drag-and-drop action on both Android and iOS platforms using the start (startX, startY) and end (endX, endY) coordinates for the drag gesture, along with the speed (1000).For Android, it executes the mobile: dragGesture script using JavascriptExecutor with androidDriver. For iOS, it executes the same script using iosDriver.
+
+Method name: swipeActionWithParam(WebElement ele, String direction, int speed, float percent)
+Description: This method performs a swipe gesture on mobile devices for Android and iOS platforms. Android executes the mobile swipeGesture script using JavascriptExecutor with parameters like elementId, direction, percent and speed.iOS uses the mobile swipe script via iosDriver with similar parameters.
+
+Method name: getWebElement(String text)
+Description: This method dynamically searches and retrieves element based on their platform-specific attributes, ensuring compatibility during automation testing.
+
+Method name: swipeAtPosition(int startX, int startY, int endX, int endY)
+Description: The method executes the mobile: dragGesture command via JavascriptExecutor on the androidDriver using parameters like starting (startX, startY) and ending (endX, endY) and speed.
+
+Method name: getWebElements(String text)
+Description: This method dynamically searches and retrieves elements based on their platform-specific attributes, ensuring compatibility during automation testing.
+
+Method name: typeText2(WebElement ele, String text)
+Description: The method is used for text input in mobile automation. It clicks the element to focus on it and waits until the element is clickable. Switches to the active element and sends the specified text using sendKeys and simulates pressing Enter using the Actions class to complete the input.
+
+Method name: elementToCenter(String text)
+Description: This method is used to bring an element into the center of the screen for Android and iOS platforms.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
